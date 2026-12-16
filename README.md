@@ -35,11 +35,11 @@ O desenvolvimento foi dividido em etapas:
 
 ### Mapa de vendas
 
-![Mapa de vendas](imagens/mapa_vendas.png)
+![Mapa de vendas](Mapa.calor.faturamento.PNG)
 
 ### Mapa de relatos
 
-![Mapa de relatos](imagens/mapa_relatos.png)
+![Mapa de relatos](Mapa.calor.reclamacoes)
 
 ## 6. Respostas às perguntas do desafio
 
