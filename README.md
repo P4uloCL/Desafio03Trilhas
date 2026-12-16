@@ -87,3 +87,6 @@ Com base nos resultados encontrados, recomendamos:
 ---
 
 **Conclusão:** A análise identificou o Bar Lagoa, entre 18h e 20h, como o principal ponto crítico do festival. A concentração de reclamações relacionadas a pagamentos, acompanhada de uma queda de 28% no faturamento, aponta para a necessidade de melhorias na infraestrutura e nos processos operacionais dos pontos de venda.
+
+Link público da planilha: https://docs.google.com/spreadsheets/d/e/2PACX-1vS492k4Fao_jIUjKwAwsZT5eCMdXWNG0celGZ0ARJGCVFSdTNiQgjE9wCPW0TT7J4Kn77Gy_IvosKCA/pubhtml?utm_source=chatgpt.com
+
