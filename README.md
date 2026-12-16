@@ -39,7 +39,7 @@ O desenvolvimento foi dividido em etapas:
 
 ### Mapa de relatos
 
-![Mapa de relatos](Mapa.calor.reclamacoes)
+![Mapa de relatos](Mapa.calor.reclamacoes.PNG)
 
 ## 6. Respostas às perguntas do desafio
 
